@@ -1,4 +1,3 @@
-![Header](./MorelHeader.png)
 <h1 align="center">Hi 👋, I'm Morel Avraham</h1>
 
 <p align="center">
