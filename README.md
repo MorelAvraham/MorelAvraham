@@ -4,7 +4,6 @@
   <a href="https://www.linkedin.com/in/morel-avraham/">
     <img src="https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8" alt="LinkedIn Profile"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=MorelAvraham&label=Profile%20views&color=0e75b6&style=flat" alt="MorelAvraham" />
 </p>
 
 <h3 align="center">EECS & MBA Student | Design Verification Intern @ Qualcomm </h3>
