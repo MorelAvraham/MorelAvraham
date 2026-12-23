@@ -1,6 +1,4 @@
-# Morel Avraham
-
-### Design verification, Qualcomm
+<img src="assets/banner.svg" alt="Morel Avraham. Design verification, Qualcomm" width="100%">
 
 I'm a student design verification engineer at **Qualcomm**. I'm studying for a B.Sc. in Electrical Engineering & Computer Science and an MBA in Data Science at the Hebrew University of Jerusalem.
 
