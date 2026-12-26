@@ -1,36 +1,28 @@
-<img src="assets/banner.svg" alt="Morel Avraham. Design verification, Qualcomm" width="100%">
+<p>
+  <img src="assets/banner.svg" alt="Morel Avraham, Design Verification at Qualcomm" width="100%">
+</p>
 
-I work in **design verification** at **Qualcomm** as a student engineer. I'm in my final year at the Hebrew University of Jerusalem, finishing two degrees: a **B.Sc. in Electrical Engineering & Computer Science** and an **MBA in Data Science**. After I graduate, I want to work full-time in design verification.
+Student Design Verification Engineer at **Qualcomm**, with hands-on experience in constrained-random verification, functional coverage, regression triage and root-cause debug. Final-year student at the Hebrew University of Jerusalem, completing a B.Sc. in Electrical Engineering and Computer Science alongside an MBA in Data Science.
 
-## Verification
+Open to full-time design verification roles after graduation. [LinkedIn](https://www.linkedin.com/in/morel-avraham/)
 
-<img src="assets/verification.svg" alt="The verification loop: constrained random, regression, debug, functional coverage. Coverage holes become new constraints." width="100%">
+## Technical skills
 
-- **Constrained random and functional coverage:** random tests to reach the cases nobody would think to write, and coverage to show what is still untested.
-- **Debug:** from a failing test, through waveforms and logs, to the root cause.
-- **Regressions:** running them, sorting the failures, and scripting the repetitive parts.
+<table>
+  <tr><td><b>Verification</b></td><td>SystemVerilog, constrained-random stimulus, functional coverage, regression triage, waveform debug</td></tr>
+  <tr><td><b>Programming</b></td><td>Python, C, C++, Java, Kotlin</td></tr>
+  <tr><td><b>Embedded</b></td><td>ESP32-S3, ESP-IDF, Bluetooth Low Energy, IMU sensors</td></tr>
+  <tr><td><b>Tools</b></td><td>Linux, Git, GitHub Actions, Claude Code, Cursor</td></tr>
+</table>
 
 ## Final project: Buzzer
 
-**[Buzzer](https://github.com/MorelAvraham/Buzzer)** helps basketball players improve their shot when they practise alone. A sensor sleeve measures the arm, a phone camera follows the ball and the body, and the app shows what was different from the player's own made shots.
+[**Buzzer**](https://github.com/MorelAvraham/Buzzer) is a basketball shooting analysis system that combines a wearable sensor sleeve, an Android app and computer vision. It compares each shot with the player's own successful shots and highlights the differences in technique.
 
-I work on every part of it: the system architecture, the sleeve hardware and its ESP32-S3 firmware, the Android app in Kotlin, and the video analysis in Python.
+- **System architecture:** leading the end-to-end design across hardware, firmware, mobile and analysis.
+- **Pre-hardware validation:** a sleeve emulator that streams synthetic sensor data over Bluetooth, with clock drift, timestamp wraparound and packet loss, to test the app before the hardware is available.
+- **Firmware:** ESP32-S3 firmware for streaming motion data over Bluetooth Low Energy.
+- **Android app:** synchronized recording of video and sensor data on a common time base, in Kotlin.
+- **Computer vision:** body pose, ball tracking, and detection of the release and shot outcome, in Python.
 
-**Testing before the hardware exists:** a second phone acts as the sleeve and streams made-up sensor data over real Bluetooth. Its clock drifts and it drops packets when the link is slow, so we can test how the app copes before the first sleeve is built.
-
-Buzzer is in development with Barak Kappah and Eitan Simckes, for our final exhibition in June 2027.
-
-## Tools
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/systemverilog-dark.svg"><img src="assets/systemverilog-light.svg" alt="SystemVerilog"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/c-dark.svg"><img src="assets/c-light.svg" alt="C"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cpp-dark.svg"><img src="assets/cpp-light.svg" alt="C++"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/python-dark.svg"><img src="assets/python-light.svg" alt="Python"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/java-dark.svg"><img src="assets/java-light.svg" alt="Java"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/linux-dark.svg"><img src="assets/linux-light.svg" alt="Linux"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/claude-code-dark.svg"><img src="assets/claude-code-light.svg" alt="Claude Code"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cursor-dark.svg"><img src="assets/cursor-light.svg" alt="Cursor"></picture>
-</p>
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/morel-avraham/)
+In development as a team of three with Barak Kappah and Eitan Simckes. Final exhibition: June 2027.
